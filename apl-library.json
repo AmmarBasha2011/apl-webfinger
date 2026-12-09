@@ -1,20 +1,20 @@
 {
-  "name": "webfinger",
-  "package": "webfinger",
-  "version": "1.0.0",
-  "title": "مكتبة webfinger — مكتبة webfinger للغة APL للغة APL",
-  "description": "مكتبة webfinger للغة APL. كلمات عربية للغة APL تلف حزمة webfinger.",
-  "entry": "webfinger_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "webfinger"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "webfinger"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-webfinger"
+ "name": "webfinger",
+ "package": "webfinger",
+ "version": "1.0.0",
+ "title": "مكتبة webfinger للغة APL",
+ "description": "مكتبة webfinger للغة APL. كلمات عربية للغة APL تلف حزمة webfinger.",
+ "entry": "webfinger_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "webfinger"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "webfinger"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-webfinger"
 }
